@@ -1,0 +1,2 @@
+# mesora
+masoratic text analyzer
